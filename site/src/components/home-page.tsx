@@ -65,7 +65,7 @@ export function HomePage() {
 
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (paused || reduced || active || playingFeatured) return;
+    if (paused || reduced || active || playingFeatured || (slide === 0 && !featuredVideoRef.current?.ended)) return;
     const timer = window.setTimeout(() => setSlide((n) => (n + 1) % featured.length), 6000);
     return () => window.clearTimeout(timer);
   }, [slide, paused, active, playingFeatured]);
