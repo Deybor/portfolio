@@ -1,0 +1,1 @@
+import{n as e}from"./film-pages-BJE4TO7B.js";var t=e;export{t as component};

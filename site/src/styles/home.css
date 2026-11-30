@@ -103,7 +103,7 @@
   transition: transform 1s;
 }
 
-.featured-slide:nth-child(2) .hero-shot img {
+.featured-slide[data-project="black"] .hero-shot img {
   object-fit: contain;
   object-position: center;
   background: #171915;
@@ -111,6 +111,14 @@
 
 .hero-shot:hover img {
   transform: scale(1.02);
+}
+
+.hero-shot video {
+  display: block;
+  width: 100%;
+  height: clamp(420px, 54vw, 760px);
+  object-fit: contain;
+  background: #071019;
 }
 
 .hero-caption {
@@ -665,6 +673,10 @@ body.modal-open {
   }
 
   .hero-shot img {
+    height: 360px;
+  }
+
+  .hero-shot video {
     height: 360px;
   }
 

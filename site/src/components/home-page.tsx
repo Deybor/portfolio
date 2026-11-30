@@ -5,8 +5,8 @@ const featured = [
   {
     id: "overlayer",
     kicker: "Featured / Overlayer",
-    image: "/films/overlayer.jpg",
-    alt: "Blue light trails and coins passing the Overlayer brand mark",
+    image: "/films/overlayer-network-cover-v3.jpg",
+    alt: "Overlayer — independent concept trailer",
   },
   {
     id: "sound",
@@ -33,6 +33,8 @@ export function HomePage() {
   const [active, setActive] = useState<Project | null>(null);
   const [slide, setSlide] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [playingFeatured, setPlayingFeatured] = useState(false);
+  const featuredVideoRef = useRef<HTMLVideoElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const openerRef = useRef<HTMLElement | null>(null);
   const touchRef = useRef<{ x: number; y: number } | null>(null);
@@ -63,10 +65,14 @@ export function HomePage() {
 
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (paused || reduced || active) return;
+    if (paused || reduced || active || playingFeatured) return;
     const timer = window.setTimeout(() => setSlide((n) => (n + 1) % featured.length), 6000);
     return () => window.clearTimeout(timer);
-  }, [slide, paused, active]);
+  }, [slide, paused, active, playingFeatured]);
+
+  useEffect(() => {
+    if (slide !== 0) featuredVideoRef.current?.pause();
+  }, [slide]);
 
   useEffect(() => {
     document.body.classList.toggle("modal-open", Boolean(active));
@@ -135,13 +141,30 @@ export function HomePage() {
               <div
                 className="featured-slide"
                 key={item.id}
+                data-project={item.id}
                 role="group"
                 aria-roledescription="slide"
                 aria-label={`${index + 1} of ${featured.length}: ${item.kicker}`}
                 aria-hidden={index !== slide}
                 inert={index !== slide}
               >
-                <button
+                {item.id === "overlayer" ? (
+                  <div className="hero-shot">
+                    <video
+                      ref={featuredVideoRef}
+                      controls
+                      playsInline
+                      preload="metadata"
+                      poster={item.image}
+                      aria-label="Overlayer — independent concept trailer"
+                      onPlay={() => setPlayingFeatured(true)}
+                      onPause={() => setPlayingFeatured(false)}
+                      onEnded={() => setPlayingFeatured(false)}
+                    >
+                      <source src="/films/overlayer.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                ) : <button
                   className="hero-shot"
                   type="button"
                   aria-label={`Open ${item.kicker} case study`}
@@ -158,7 +181,7 @@ export function HomePage() {
                     <span>{item.kicker}</span>
                     <span>View project ↗︎</span>
                   </span>
-                </button>
+                </button>}
               </div>
             ))}
           </div>
