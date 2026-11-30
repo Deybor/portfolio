@@ -3,6 +3,12 @@ import { filters, projects, type FilterId, type Project } from "@/data/projects"
 
 const featured = [
   {
+    id: "overlayer",
+    kicker: "Featured / Overlayer",
+    image: "/films/overlayer.jpg",
+    alt: "Blue light trails and coins passing the Overlayer brand mark",
+  },
+  {
     id: "sound",
     kicker: "Featured / Sound in context",
     image: "/portfolio/speaker-wide.webp",

@@ -16,6 +16,18 @@ const asset = (file: string) => `/portfolio/${file}`;
 
 export const projects: Project[] = [
   {
+    id: "overlayer",
+    title: "Overlayer",
+    category: "Motion",
+    label: "Overlayer / Independent concept trailer",
+    cover: "/films/overlayer.jpg",
+    video: "/films/overlayer.mp4",
+    images: [],
+    intro: "A self-initiated cinematic 3D concept trailer inspired by Overlayer.",
+    focus: "Flowing blue trails, stablecoin imagery and a luminous brand reveal connect an abstract digital landscape to a desktop product sequence.",
+    details: "Independent 3D motion design by Adesina Adebola. Not commissioned by or affiliated with Overlayer. Presented as a silent concept film.",
+  },
+  {
     id: "sound",
     title: "Sound in context",
     category: "Product",

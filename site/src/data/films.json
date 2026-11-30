@@ -1,5 +1,19 @@
 [
   {
+    "slug": "overlayer",
+    "title": "Overlayer",
+    "subtitle": "Independent concept trailer",
+    "kind": "Product film",
+    "duration": "0:32",
+    "format": "Landscape",
+    "summary": "A cinematic 3D concept trailer exploring the Overlayer brand through light, movement and digital product interfaces.",
+    "notes": "Flowing blue trails, stablecoin imagery and a luminous brand reveal lead into a desktop product sequence.",
+    "credit": "A self-initiated 3D motion design project by Adesina Adebola, inspired by Overlayer. Created independently; not commissioned by or affiliated with Overlayer. Presented as a silent concept film.",
+    "links": [],
+    "video": "/films/overlayer.mp4",
+    "poster": "/films/overlayer.jpg"
+  },
+  {
     "slug": "lotus-drivetrain",
     "title": "Lotus 7",
     "subtitle": "How the drivetrain works",
