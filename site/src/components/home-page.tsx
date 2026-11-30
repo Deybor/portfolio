@@ -153,6 +153,8 @@ export function HomePage() {
                     <video
                       ref={featuredVideoRef}
                       controls
+                      autoPlay
+                      muted
                       playsInline
                       preload="metadata"
                       poster={item.image}
