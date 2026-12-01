@@ -33,7 +33,6 @@ export function HomePage() {
   const [active, setActive] = useState<Project | null>(null);
   const [slide, setSlide] = useState(0);
   const [paused, setPaused] = useState(false);
-  const [playingFeatured, setPlayingFeatured] = useState(false);
   const featuredVideoRef = useRef<HTMLVideoElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const openerRef = useRef<HTMLElement | null>(null);
@@ -65,10 +64,10 @@ export function HomePage() {
 
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (paused || reduced || active || playingFeatured || (slide === 0 && !featuredVideoRef.current?.ended)) return;
+    if (paused || reduced || active) return;
     const timer = window.setTimeout(() => setSlide((n) => (n + 1) % featured.length), 6000);
     return () => window.clearTimeout(timer);
-  }, [slide, paused, active, playingFeatured]);
+  }, [slide, paused, active]);
 
   useEffect(() => {
     if (slide !== 0) featuredVideoRef.current?.pause();
@@ -159,9 +158,6 @@ export function HomePage() {
                       preload="metadata"
                       poster={item.image}
                       aria-label="Overlayer — independent concept trailer"
-                      onPlay={() => setPlayingFeatured(true)}
-                      onPause={() => setPlayingFeatured(false)}
-                      onEnded={() => setPlayingFeatured(false)}
                     >
                       <source src="/films/overlayer.mp4" type="video/mp4" />
                     </video>
