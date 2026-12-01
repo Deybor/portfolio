@@ -70,7 +70,16 @@ export function HomePage() {
   }, [slide, paused, active]);
 
   useEffect(() => {
-    if (slide !== 0) featuredVideoRef.current?.pause();
+    const video = featuredVideoRef.current;
+    if (!video) return;
+    if (slide === 0) {
+      video.currentTime = 0;
+      void video.play().catch(() => {
+        // Leave the controls available when the browser blocks autoplay.
+      });
+    } else {
+      video.pause();
+    }
   }, [slide]);
 
   useEffect(() => {
