@@ -75,7 +75,7 @@ export function HomePage() {
     if (slide === 0) {
       video.currentTime = 0;
       void video.play().catch(() => {
-        // Leave the controls available when the browser blocks autoplay.
+        // Keep the poster visible when the browser blocks autoplay.
       });
     } else {
       video.pause();
@@ -160,7 +160,7 @@ export function HomePage() {
                   <div className="hero-shot">
                     <video
                       ref={featuredVideoRef}
-                      controls
+                      disablePictureInPicture
                       autoPlay
                       muted
                       playsInline

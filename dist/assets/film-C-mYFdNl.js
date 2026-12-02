@@ -1,0 +1,1 @@
+import{n as e}from"./film-pages-BD16akY2.js";var t=e;export{t as component};
