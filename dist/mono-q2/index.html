@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>What makes something good? — Adesina Adebola</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4H20V20" stroke="currentColor" stroke-width="1.65" fill="none"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7" fill="none"/></symbol>
+</defs></svg>
+<header class="shell top">
+<a class="logo" href="#work" aria-label="Adesina Adebola, home"><svg viewBox="0 0 60 40" fill="currentColor" aria-hidden="true"><path d="M0 37 17 3h8L8 37H0Zm13 0L30 3h8L21 37h-8Zm13 0L43 3h5l12 34h-9l-6.3-19L35 37Z"/></svg><span>Adesina Adebola</span></a>
+<nav aria-label="Main"><a href="#work" class="navwork">Work</a><button data-open="about">About<span> me</span></button><button class="pill" data-open="answer">Read my answer <svg><use href="#arrow"/></svg></button></nav>
+</header>
+<main class="shell" id="main">
+<section id="work" class="view">
+<div class="hero">
+<h1>What makes<br>something <em>good?</em></h1>
+<div class="intro"><div class="meta">Mono Fellowship, Question 02</div>
+<p>I started out wanting to learn how to build things with AI. I ended up spending considerably more time learning what makes something good.</p></div>
+</div>
+<div class="cards">
+<a href="#devora" class="card">
+<div class="cover purple"><div class="device"><div class="glass"><img src="assets/home.png" alt="Devora’s mobile budget screen showing what’s available in each category"></div></div></div>
+<div class="caption"><div><h2>Devora</h2><p>Product design &amp; development</p></div><svg><use href="#arrow"/></svg></div>
+</a>
+<a href="#amara" class="card">
+<div class="cover golden"><img src="assets/stud.webp" alt="A gold heart stud with a faceted stone above rippled sand"></div>
+<div class="caption"><div><h2>Amara Nest</h2><p>Jewellery design &amp; CAD</p></div><svg><use href="#arrow"/></svg></div>
+</a>
+<a href="#lotus" class="card">
+<div class="cover road"><img src="assets/car.jpg" alt="Green Lotus 7 in the final automotive film"><span class="playtag"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1 11 6 2 11Z" fill="currentColor"/></svg> 1:12</span></div>
+<div class="caption"><div><h2>Lotus 7</h2><p>Technical animation</p></div><svg><use href="#arrow"/></svg></div>
+</a>
+</div>
+</section>
+
+<section id="devora" class="view story" hidden>
+<div class="storyTop"><a class="back" href="#work"><svg><use href="#right"/></svg> All projects</a><span>01 / 03</span></div>
+<div class="lead"><div><p class="meta">Product development &nbsp; / &nbsp; June – December 2026</p><h1>Devora</h1></div><p>My first budgeting app turned a number red when I overspent. Eventually I started wondering, <em>what am I supposed to do with that red number?</em></p></div>
+<div class="lab grid2">
+<div class="walk">
+<div class="tabs" aria-label="Budget prototype"><button data-step="tracker">First build</button><button data-step="saved">First revision</button><button data-step="warning">Latest version</button></div>
+<div aria-live="polite"><h2 id="walkTitle"></h2><p id="walkText"></p></div>
+<div id="decisions"></div>
+<p class="note">Interactive walkthrough using real prototype screens and fictional amounts. The first example uses Transport and the later one uses Repairs. Both show ₦8,000 spent against ₦5,000.</p>
+</div>
+<div id="screenbox"><button class="enlarge" aria-label="Enlarge screen" data-zoom><img id="screen" src="assets/tracker.png" alt="Original budget tracker"></button><div id="hotspots"></div></div>
+</div>
+<div class="essay"><h2>Learning to question<br>my own brief.</h2><div><p>I built my first tracker with AI helping me write the code. Once I could use it, I realised how much of the work I’d left to the person looking at the screen.</p>
+<p>I interviewed people about how they managed money and studied how other apps handled a shortfall. In one iteration, my prototype saved a payment and then opened a separate warning. I asked for the warning and both choices to appear on the entry screen instead.</p>
+<p>Then I had to check the maths. What if the person entered ₦8,000 by mistake and corrected it to ₦6,000? I used automated checks to compare both paths through the next payday. After different adjustments, both reached the same final balances. That gave me a way to check the logic before testing it with people.</p><small>AI-assisted React and Electron build, followed by individual HTML prototypes. Devora was the working name for Yúrà. These are early experiments.</small></div></div>
+<a class="next" href="#amara">Next project <strong>Amara Nest</strong><svg><use href="#right"/></svg></a>
+</section>
+
+<section id="amara" class="view story" hidden>
+<div class="storyTop"><a class="back" href="#work"><svg><use href="#right"/></svg> All projects</a><span>02 / 03</span></div>
+<div class="lead"><div><p class="meta">Jewellery design &amp; CAD &nbsp; / &nbsp; October 2026</p><h1>Amara Nest</h1></div><p>My first concept looked convincing on screen. But how would the stone stay in place, and where would the post attach?</p></div>
+<div class="gallery">
+<div class="tabs" aria-label="Amara studies"><button data-look="early">Early concept</button><button data-look="parts">Assembly</button><button data-look="drawing">Dimensions</button><button data-look="pair">Final pair</button></div>
+<div id="study"><button data-zoom class="enlarge" aria-label="Enlarge jewellery study"><img src="assets/early.webp" id="studyImg" alt="Early AI-generated concept for the studs"></button></div>
+<div id="plans" hidden aria-label="Revision 49 drawings"><button data-plan="1">Overview</button><button data-plan="2">Assembly</button><button data-plan="3">Post & shell</button><button data-plan="4">Stone & seat</button></div>
+<p class="note" id="studyCaption" aria-live="polite"></p></div>
+<div class="essay"><h2>From a picture<br>to a part.</h2><div><p>I wanted to design studs that could sit alongside ÌTURA’s Amara heart necklace. AI helped me explore different silhouettes. Once I chose a direction, I had to make decisions the concept image had skipped.</p>
+<p>In Blender I worked through the shell, seat, prongs and post. The head measures 9.04 by 9.34 mm. The post shaft is just 0.80 mm across. Preparing sections and dimensions made me look at the back and sides as closely as the front.</p>
+<small>Independent digital design study. The dimensions describe the model. Fit and manufacturability still need a physical sample and jeweller review.</small></div></div>
+<div class="reveal" style="--split:46%">
+<img src="assets/finished.webp" alt="Rendered heart-shaped stud"><img src="assets/mesh.webp" alt="Wireframe showing model construction">
+<span>Wireframe</span><span>Render</span><div class="handle"><b>↔</b></div>
+<input aria-label="Slide to compare wireframe and render" type="range" value="46" min="0" max="100">
+</div>
+<p class="note centered">Drag the divider to inspect the same model before and after materials.</p>
+<a class="next" href="#lotus">Next project <strong>Lotus 7</strong><svg><use href="#right"/></svg></a>
+</section>
+
+<section id="lotus" class="view story" hidden>
+<div class="storyTop"><a class="back" href="#work"><svg><use href="#right"/></svg> All projects</a><span>03 / 03</span></div>
+<div class="lead"><div><p class="meta">Technical animation &nbsp; / &nbsp; October 2026</p><h1>Lotus 7</h1></div><p>I’d shown how a gearbox works, but I’d cut away from the car before showing where it belonged. Could a viewer follow the power all the way to the wheels?</p></div>
+<div class="film">
+<div class="tabs" aria-label="Film version"><button data-film="early">Early study</button><button data-film="lotus">Final film</button><button data-film="compare">Compare scenes</button></div>
+<div id="player"><video playsinline controls preload="none" poster="assets/car.jpg" aria-label="Silent Lotus 7 automotive explainer"></video><button class="play" aria-label="Play film"><svg viewBox="0 0 18 18"><path fill="currentColor" d="M3 1 17 9 3 17Z"/></svg></button></div>
+<div id="shots" hidden><figure><img src="assets/gear.jpg" alt="Isolated gearbox against black"><figcaption>Early · 0:37<br>The gearbox appears on its own.</figcaption></figure><figure><img src="assets/location.jpg" alt="Transmission tunnel in the car"><figcaption>Final · 0:37<br>The camera establishes its position first.</figcaption></figure><figure><img src="assets/power.jpg" alt="Complete power path to rear axle"><figcaption>Final · 0:59<br>The full car connects the parts.</figcaption></figure></div>
+<p class="note" id="filmCaption" aria-live="polite"></p></div>
+<div class="essay"><h2>Teaching through<br>the camera.</h2><div><p>I compared my early shots with technical explainers and used AI to help analyse the camera movement and revise the Blender scene. It was easy to get caught up in whether a shot looked impressive.</p><p>I gave myself a simpler test. Could I point to the gearbox inside the car before the close-up? I revised the sequence to show the transmission tunnel first, reveal the gears, then trace the route to the rear axle.</p>
+<small>Independent explainer using credited vehicle and representative mechanical assets. Source credits appear at the end of the final film. The mechanism is illustrative.</small></div></div>
+<a class="next" href="#devora">First project <strong>Devora</strong><svg><use href="#right"/></svg></a>
+</section>
+</main>
+<footer class="shell"><span>© 2026 Adesina Adebola</span><button id="toTop">Back to top ↑</button></footer>
+<dialog id="reader"><button class="close" aria-label="Close">×</button>
+<article id="answer"><p class="meta">Mono Fellowship, Question 02</p><h2>What I taught myself</h2>
+<p>I started out wanting to learn how to build things with AI. I ended up spending considerably more time learning what makes something good.</p>
+<p>One of my earliest experiments was a budgeting application. I still remember how exciting it was to open something I’d built on my own computer.</p>
+<p>It calculated budgets, recorded expenses and turned numbers red when I overspent.</p>
+<p>Then I started wondering what someone was supposed to do with that red number.</p>
+<p>I began studying existing products, interviewing people, questioning design decisions and testing how the application behaved under different circumstances.</p>
+<p>I found myself applying the same approach elsewhere.</p>
+<p>Could a piece of jewellery I designed actually be manufactured? Would someone watching my automotive animation understand how a gearbox works? How could I verify that something an AI confidently told me was correct?</p>
+<p>These questions pushed me into subjects I hadn’t originally intended to study.</p>
+<p>I did most of the work on these projects myself. I used AI for specific tasks, from exploring design directions to helping me write and check code. I decided what to build, what to keep and what needed another pass.</p>
+<p>I’m still learning. But I’ve become considerably better at identifying the difference between something that looks impressive and something that actually serves its purpose.</p>
+<button class="pill" data-go="devora">See the first build <svg><use href="#right"/></svg></button></article>
+<article id="about" hidden><p class="meta">About me</p><h2>Adesina Adebola</h2><p>I studied mechatronics engineering and earn my living creating 3D visuals and animations. Lately, I’ve been working on Yúrà, a personal finance product that started as a tool I wanted for myself.</p><p>I design in Figma, build scenes in Blender and edit and colour grade in DaVinci Resolve. I use AI to explore alternatives, help with code and challenge my assumptions. I lead the work from the first sketch to the final review.</p><button class="pill" data-go="work">Explore my work <svg><use href="#right"/></svg></button></article>
+</dialog>
+<dialog id="viewer"><button class="close" aria-label="Close image">×</button><div id="pan"><img id="zoomed" alt=""></div><button id="magnify" class="pill">Zoom in</button></dialog>
+<script src="studio.js"></script>
+</body></html>
